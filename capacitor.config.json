@@ -1,0 +1,7 @@
+{
+  "appId": "com.miniwarriors.game",
+  "appName": "Mini Warriors 3D",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#0b1118" }
+}
